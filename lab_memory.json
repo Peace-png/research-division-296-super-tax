@@ -1,0 +1,63 @@
+{
+  "project": "division-296-super-tax",
+  "created": "2026-03-16",
+  "question": "To what extent does Division 296 genuinely target 'the wealthy' vs imposing disproportionate burden on middle-class retirees?",
+  "runs": [
+    {
+      "cycle": 1,
+      "date": "2026-03-16",
+      "question": "Division 296 super tax analysis",
+      "supported": [
+        "Bracket creep is inevitable (non-indexed threshold + inflation)",
+        "Phantom wealth tax effect (real taxes on nominal gains)",
+        "Policy conflates BALANCE with WEALTH",
+        "Long-term savers caught alongside aggressive minimizers",
+        "Tax on unrealized gains is novel internationally",
+        "Pre-emptive restructuring likely before threshold"
+      ],
+      "rejected": [
+        "Cisplatin Threshold cliff effect (smoothed by proportional application)",
+        "Exit cascade dynamics (tax burden insufficient for cascade)"
+      ],
+      "unknown": [
+        "Actual behavioral responses (need empirical data)",
+        "Government revenue forecasts accuracy",
+        "Political sustainability of policy"
+      ],
+      "next_tests": [
+        "Monitor SMSF establishment/closure rates",
+        "Track balance distribution changes at threshold",
+        "Measure contribution patterns at $1.5M-$2.5M range",
+        "Calculate effective real tax rates under different inflation scenarios",
+        "Survey accountants on client behavioral changes"
+      ],
+      "agents_used": [
+        "ClaudeResearcher (Scientist)",
+        "GrokResearcher (Skeptic)",
+        "ClaudeResearcher (Historian)",
+        "CodexResearcher (DataScientist)",
+        "CodexResearcher (Experimenter)",
+        "CodexResearcher (Philosopher)",
+        "GeminiResearcher (Explainer)",
+        "CodexResearcher (Ideologist)",
+        "CodexResearcher (Simulator)",
+        "CodexResearcher (Artist)"
+      ],
+      "status": "complete"
+    }
+  ],
+  "dead_ends": [],
+  "open_questions": [
+    "Will the threshold be indexed after political pressure?",
+    "How will SMSF trustees respond to liquidity constraints?",
+    "What happens to revenue if behavioral responses exceed Treasury estimates?",
+    "Does this create constitutional challenges regarding property rights?"
+  ],
+  "key_insights": [
+    "The $3M threshold is not indexed, creating inevitable bracket creep",
+    "Tax on unrealized gains creates 'phantom wealth' taxation during inflation",
+    "Policy catches diligent long-term savers, not just tax minimizers",
+    "The threshold of at1.5M-$2.5M will pre-emptively restructure",
+    "Effective real tax rates can exceed 100% at 5%+ inflation"
+  ]
+}
